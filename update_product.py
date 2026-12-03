@@ -15,15 +15,15 @@ def update_product():
         return
 
     try:
-        marks = float(input("Enter New Marks (0-100): "))
+        price = float(input("Enter New Price : "))
 
-        if not 0 <= marks <= 100:
-            print("Marks must be between 0 and 100.")
+        if not 0 <= marks:
+            print("Marks must be 0 or Large.")
             return
 
     except ValueError:
         print("Please enter a valid number.")
         return
 
-    product["marks"] = marks
-    print("Marks updated successfully!")
+    product["price"] = price
+    print("Price updated successfully!")
